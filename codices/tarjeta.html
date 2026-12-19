@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vivi Kieffer · Codices</title>
+<meta name="description" content="Tarjeta digital de Vivi Kieffer, Codices Decor · Codices Art. Cada muro, una historia.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Vivi Kieffer · Codices">
+<meta property="og:description" content="Codices Decor · Codices Art. Cada muro, una historia.">
+<meta property="og:image" content="https://codices.lat/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  /* A business card that lives on the phone: one centred card, the artwork in a gilt frame, then one-tap actions. */
+  :root {
+    --paper: #FFFFFF; --stone: #F6F4EF; --ink: #1D1B18; --muted: #5E5A53; --bronze: #8B6914; --gold: #D4AF37; --rule: #E6E2D8;
+    --display: "Cinzel", "Trajan Pro", Georgia, serif; --serif: "EB Garamond", Garamond, Georgia, serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--stone); color: var(--ink); font-family: var(--serif); display: grid; place-items: center; padding: 1.5rem 1rem; }
+  .card { width: 100%; max-width: 26rem; background: var(--paper); border: 1px solid var(--rule); padding: 2rem 1.75rem 1.75rem; text-align: center; box-shadow: 0 10px 40px rgba(29, 27, 24, 0.08); }
+  .mark { font-size: 2.1rem; letter-spacing: 0.16em; padding-left: 0.16em; margin: 0;
+    background: linear-gradient(90deg, #D4AF37 0%, #C4A030 20%, #BAA878 50%, #B0B0B0 80%, #A0A0A0 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; }
+  .tag { font-family: var(--display); font-size: 0.75rem; letter-spacing: 0.22em; color: var(--bronze); margin: 0.35rem 0 1.5rem; }
+  .art { width: 11rem; margin: 0 auto 1.4rem; padding: 0.5rem; border: 1px solid var(--gold); position: relative; }
+  .art::before, .art::after { content: ""; position: absolute; width: 0.9rem; height: 0.9rem; border: 1px solid var(--gold); }
+  .art::before { top: -0.4rem; left: -0.4rem; border-right: 0; border-bottom: 0; }
+  .art::after { bottom: -0.4rem; right: -0.4rem; border-left: 0; border-top: 0; }
+  .art img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+  h1 { font-weight: 400; font-size: 2rem; margin: 0; line-height: 1.1; }
+  .role { font-family: var(--display); font-size: 0.8125rem; letter-spacing: 0.16em; color: var(--bronze); margin: 0.5rem 0 1.5rem; line-height: 1.6; }
+  .actions { display: grid; gap: 0.6rem; }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3rem; padding: 0.65rem 1rem; text-decoration: none;
+    font-family: var(--display); font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); border: 1px solid var(--rule); background: var(--paper); }
+  .btn:hover, .btn:focus-visible { border-color: var(--gold); color: var(--bronze); outline: none; }
+  .btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .btn.primary:hover, .btn.primary:focus-visible { background: var(--bronze); border-color: var(--bronze); color: var(--paper); }
+  .btn svg { width: 1.1rem; height: 1.1rem; flex-shrink: 0; }
+  .details { margin: 1.5rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--rule); font-size: 1rem; color: var(--muted); line-height: 1.7; }
+  .details a { color: var(--ink); text-decoration: none; }
+  .qr { display: none; margin: 1.5rem auto 0; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+  .qr p { font-size: 0.9375rem; color: var(--muted); margin: 0.75rem 0 0; }
+  #qrcode { display: inline-block; padding: 0.5rem; background: #fff; }
+  @media (min-width: 900px) and (hover: hover) { .qr { display: block; } }
+</style>
+</head>
+<body>
+<main class="card">
+  <p class="mark">CODICES</p>
+  <p class="tag">CADA MURO, UNA HISTORIA</p>
+  <div class="art"><img src="images/tarjeta-espiral.jpg" width="600" height="600" alt="Abstracción Volumétrica II, obra dorada en espiral de la Colección Oro"></div>
+  <h1>Vivi Kieffer</h1>
+  <p class="role">Codices Decor · Codices Art</p>
+
+  <div class="actions">
+    <a class="btn primary" href="vivi-kieffer.vcf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+      Guardar contacto</a>
+    <a class="btn" href="https://wa.me/595976194641" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
+      WhatsApp</a>
+    <a class="btn" href="mailto:codices.latam@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg>
+      Correo</a>
+    <a class="btn" href="https://www.instagram.com/codices.latam" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+      Instagram</a>
+    <a class="btn" href="https://codices.lat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+      codices.lat</a>
+  </div>
+
+  <div class="details">
+    <a href="mailto:codices.latam@gmail.com">codices.latam@gmail.com</a><br>
+    <a href="https://wa.me/595976194641">+595 976 194 641</a><br>
+    Asunción · Latinoamérica
+  </div>
+
+  <div class="qr" aria-label="Código QR de esta tarjeta">
+    <div id="qrcode"></div>
+    <p>Escanea con el celular para guardar el contacto</p>
+  </div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+  try {
+    if (window.QRCode) new QRCode(document.getElementById('qrcode'), { text: 'https://codices.lat/tarjeta.html', width: 150, height: 150, colorDark: '#1D1B18', colorLight: '#FFFFFF' });
+  } catch (e) {}
+</script>
+</body>
+</html>
