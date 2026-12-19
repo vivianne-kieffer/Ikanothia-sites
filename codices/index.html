@@ -44,6 +44,7 @@
       "slogan": "Cada muro, una historia",
       "description": "Decoración y arte en canvas para departamentos, casas, torres y hoteles en Latinoamérica.",
       "email": "info@codices.lat",
+      "sameAs": ["https://www.instagram.com/codices.latam"],
       "founder": { "@type": "Person", "name": "Vivi Kieffer" },
       "address": { "@type": "PostalAddress", "addressLocality": "Asunción", "addressCountry": "PY" },
       "areaServed": [
@@ -206,7 +207,7 @@
   .formats span::before { content: "◆"; color: var(--gold); font-size: 0.55rem; vertical-align: 0.2em; margin-inline: 1rem; }
   .formats span:nth-child(-n+2)::before { content: none; }
   .services { display: grid; gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
-  @media (min-width: 900px) { .services { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 900px) { .services { max-width: 46rem; } }
   .model-note { padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--gold); background: var(--stone); min-width: 0; }
   .model-note h3 { font-size: 1.375rem; margin-bottom: 0.5rem; color: var(--bronze); }
   .model-note p { color: var(--ink); }
@@ -245,6 +246,13 @@
   @media (min-width: 860px) { .renders { grid-template-columns: 1fr 1fr; } .renders .wide { grid-column: 1 / -1; } }
   .kind-line { margin-top: 1.75rem; font-family: var(--display); font-size: 0.8125rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronze); }
   .past-title { font-size: 1.5rem; margin: 2.5rem 0 1.5rem; }
+
+  /* Project 2 */
+  .p2 { margin-top: clamp(1rem, 3vw, 2rem); }
+  .p2-title { font-size: clamp(1.5rem, 3.4vw, 2.125rem); margin-bottom: 0.75rem; }
+  .p2-lead { color: var(--muted); max-width: 40em; }
+  .p2-grid { display: grid; gap: clamp(1.5rem, 3vw, 2rem); margin-top: 1.75rem; grid-template-columns: 1fr; }
+  @media (min-width: 760px) { .p2-grid { grid-template-columns: repeat(3, 1fr); } .p2-grid .p2-wide { grid-column: 1 / -1; } }
 
   /* Other projects */
   .past { display: grid; gap: 2rem; }
@@ -306,7 +314,9 @@
   .contact h2 { font-size: clamp(2.125rem, 5vw, 3.25rem); }
   .contact .sub { max-width: 34em; color: var(--muted); margin: 1rem auto 0; }
   .channels { display: grid; gap: 1.25rem; margin: 2.25rem auto 0; max-width: 40rem; text-align: left; }
-  .channels { max-width: 24rem; }
+  @media (min-width: 640px) { .channels { grid-template-columns: 1fr 1fr; } }
+  .channel .v a { color: var(--ink); text-decoration: none; }
+  .channel .v a:hover { color: var(--bronze); }
   .channel { border: 1px solid var(--gold); padding: 1.1rem 1.25rem; min-width: 0; }
   .channel .k { font-family: var(--display); font-size: 0.8125rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bronze); }
   .channel .v { font-size: 1.3125rem; user-select: all; overflow-wrap: anywhere; font-variant-numeric: lining-nums; }
@@ -343,7 +353,7 @@
         <li><a href="#decor">Decor</a></li>
         <li><a href="#coleccion-oro"><span data-l="es">Colección Oro</span><span data-l="en">Gold Collection</span></a></li>
         <li><a href="#art">Art</a></li>
-        <li><a href="#proximamente"><span data-l="es">Próximamente</span><span data-l="en">Coming soon</span></a></li>
+        <li><a href="#desarrolladores"><span data-l="es">Desarrolladores</span><span data-l="en">Developers</span></a></li>
         <li><a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a></li>
       </ul>
     </nav>
@@ -478,21 +488,6 @@
           <li data-l="en">Made-to-measure canvas art, sourcing, delivery and installation until it is ready to live in or rent.</li>
         </ul>
         <p><a href="#coleccion-oro"><span data-l="es">Ver el proyecto Colección Oro</span><span data-l="en">See the Gold Collection project</span></a></p>
-      </div>
-      <div class="model-note" id="departamentos-modelo">
-        <p class="label"><span data-l="es">Para desarrolladores</span><span data-l="en">For developers</span></p>
-        <h3 class="d"><span data-l="es">Servicio para departamentos modelo</span><span data-l="en">Show apartment service</span></h3>
-        <p data-l="es">Vestimos con arte los departamentos modelo de torres en preventa, para que la unidad se venda desde la primera visita.</p>
-        <p data-l="en">We dress the show apartments of towers on pre-sale with art, so the unit sells from the very first viewing.</p>
-        <ul class="model-list">
-          <li data-l="es">Selección de obras para cada ambiente: sala, comedor y dormitorios.</li>
-          <li data-l="en">A selection of works for each room: living, dining and bedrooms.</li>
-          <li data-l="es">Visualización sobre los planos o renders de la torre antes de producir.</li>
-          <li data-l="en">A visualisation on the tower's plans or renderings before production.</li>
-          <li data-l="es">Impresión en canvas a medida, enmarcado e instalación antes de abrir la sala de ventas.</li>
-          <li data-l="en">Made-to-measure canvas printing, framing and installation before the sales suite opens.</li>
-        </ul>
-        <p><a href="#contacto"><span data-l="es">Pedir una propuesta para tu torre</span><span data-l="en">Request a proposal for your tower</span></a></p>
       </div>
       </div>
 
@@ -668,46 +663,60 @@
 
       <div class="orn" aria-hidden="true"><i></i></div>
       <!--RENDERS-END-->
-      <h3 class="d past-title" data-l="es">Otros proyectos</h3>
-      <h3 class="d past-title" data-l="en">Other projects</h3>
-      <div class="past">
-        <article>
-          <h3 class="d" data-l="es">Departamento, Asunción</h3>
-          <h3 class="d" data-l="en">Apartment, Asunción</h3>
-          <p class="kind">Codices Decor</p>
-          <p data-l="es">Un departamento de dos dormitorios para estadías de mediano plazo, con una obra original como centro de cada ambiente.</p>
-          <p data-l="en">A two-bedroom apartment for medium-term stays, with an original work at the centre of each room.</p>
-        </article>
+      <div class="p2" id="proyecto-2">
+        <p class="label">Codices Decor + Art · <span data-l="es">Proyecto 2</span><span data-l="en">Project 2</span> · Asunción</p>
+        <h3 class="d p2-title"><span data-l="es">Inspiración Taína: obras de Gilbert Kieffer</span><span data-l="en">Taíno Inspiration: artwork by Gilbert Kieffer</span></h3>
+        <p class="p2-lead" data-l="es"><em>Edición limitada. Arte digital sobre lienzo.</em></p>
+        <p class="p2-lead" data-l="en"><em>Limited edition. Digital art on canvas.</em></p>
+        <p class="p2-lead" data-l="es">Decoración completa del departamento por Codices Decor, en Asunción. Dos obras de Gilbert Kieffer, en azul y violeta, dan el tono a la sala, el comedor y la mesa puesta, con vista a los árboles de la ciudad.</p>
+        <p class="p2-lead" data-l="en">Full apartment decoration by Codices Decor, in Asunción. Two works by Gilbert Kieffer, in blue and violet, set the tone for the living room, the dining room and the set table, looking out over the city’s trees.</p>
+        <div class="p2-grid">
+          <figure class="frame p2-wide">
+            <img loading="lazy" src="images/proyecto2-sala-dos-obras.jpg" width="1600" height="900" alt="Sala con televisor, sofá gris y dos obras digitales azules de Gilbert Kieffer junto al ventanal.">
+            <figcaption data-l="es"><b>Sala</b>Las dos obras, a cada lado del ventanal.</figcaption>
+            <figcaption data-l="en"><b>Living room</b>Both works, either side of the window.</figcaption>
+          </figure>
+          <figure class="frame">
+            <img loading="lazy" src="images/proyecto2-obra-lampara.jpg" width="900" height="1600" style="aspect-ratio:3/4;object-fit:cover;object-position:50% 25%" alt="Obra digital azul de Gilbert Kieffer sobre una lámpara plateada y un sofá gris.">
+            <figcaption data-l="es"><b>La obra</b>Azul y violeta, con luz cálida.</figcaption>
+            <figcaption data-l="en"><b>The work</b>Blue and violet, in warm light.</figcaption>
+          </figure>
+          <figure class="frame">
+            <img loading="lazy" src="images/proyecto2-mesa.jpg" width="900" height="1600" style="aspect-ratio:3/4;object-fit:cover;object-position:50% 30%" alt="Mesa puesta para seis con jarrón plateado, y la obra azul al fondo de la sala.">
+            <figcaption data-l="es"><b>Comedor</b>La mesa puesta, con la obra al fondo.</figcaption>
+            <figcaption data-l="en"><b>Dining</b>The set table, with the work beyond.</figcaption>
+          </figure>
+          <figure class="frame">
+            <img loading="lazy" src="images/proyecto2-sofa-ventana.jpg" width="1600" height="900" style="aspect-ratio:3/4;object-fit:cover;object-position:30% 50%" alt="Sofá gris con cojines geométricos, lámpara y la obra azul junto a la ventana con vista verde.">
+            <figcaption data-l="es"><b>Rincón</b>Vista a los árboles.</figcaption>
+            <figcaption data-l="en"><b>Corner</b>A view of the trees.</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- COMING SOON -->
-  <section class="band soon-band" id="proximamente">
+  <!-- FOR DEVELOPERS (replaced "Próximamente en Codices" 2026-12-19) -->
+  <section class="band soon-band" id="desarrolladores">
     <div class="wrap">
       <div class="head">
-        <p class="label"><span data-l="es">En desarrollo</span><span data-l="en">In development</span></p>
-        <h2 data-l="es">Próximamente en Codices</h2>
-        <h2 data-l="en">Coming to Codices</h2>
-        <p class="sub" data-l="es">Codices crece del muro a toda la casa, con un saber vivir propio.</p>
-        <p class="sub" data-l="en">Codices is growing from the wall to the whole home, with a savoir-vivre of its own.</p>
+        <p class="label"><span data-l="es">Para desarrolladores</span><span data-l="en">For developers</span></p>
+        <h2 data-l="es">Servicio para departamentos modelo</h2>
+        <h2 data-l="en">Show apartment service</h2>
+        <p class="sub" data-l="es">Vestimos con arte los departamentos modelo de torres en preventa, para que la unidad se venda desde la primera visita.</p>
+        <p class="sub" data-l="en">We dress the show apartments of towers on pre-sale with art, so the unit sells from the very first viewing.</p>
       </div>
-      <div class="soon-grid">
-        <div class="soon-card">
-          <p class="tagline"><span data-l="es">Próximamente</span><span data-l="en">Coming soon</span></p>
-          <h3 class="d"><span data-l="es">La mesa Codices</span><span data-l="en">The Codices table</span></h3>
-          <p data-l="es">Decoración de la mesa en el estilo Codices: vajilla, mantelería, centros de mesa y libros de arte.</p>
-          <p data-l="en">Table decoration in the Codices style: dinnerware, linens, centrepieces and art books.</p>
-        </div>
-        <div class="soon-card">
-          <p class="tagline"><span data-l="es">Próximamente</span><span data-l="en">Coming soon</span></p>
-          <h3 class="d">Savoir-vivre Codices</h3>
-          <p data-l="es">Clases y estilos para recibir, poner la mesa y vivir el espacio con arte.</p>
-          <p data-l="en">Classes and styles for hosting, setting the table and living with art.</p>
-        </div>
+      <div class="model-note" id="departamentos-modelo" style="max-width:46rem">
+        <ul class="model-list">
+          <li data-l="es">Selección de obras para cada ambiente: sala, comedor y dormitorios.</li>
+          <li data-l="en">A selection of works for each room: living, dining and bedrooms.</li>
+          <li data-l="es">Visualización sobre los planos o renders de la torre antes de producir.</li>
+          <li data-l="en">A visualisation on the tower's plans or renderings before production.</li>
+          <li data-l="es">Impresión en canvas a medida, enmarcado e instalación antes de abrir la sala de ventas.</li>
+          <li data-l="en">Made-to-measure canvas printing, framing and installation before the sales suite opens.</li>
+        </ul>
+        <p><a href="#contacto"><span data-l="es">Pedir una propuesta para tu torre</span><span data-l="en">Request a proposal for your tower</span></a></p>
       </div>
-      <p class="soon-note" data-l="es">Escríbenos si quieres saber cuándo abrimos.</p>
-      <p class="soon-note" data-l="en">Write to us if you would like to know when we open.</p>
     </div>
   </section>
 
@@ -758,6 +767,10 @@
           <div class="v" id="v-mail">info@codices.lat</div>
           <button class="copy" type="button" id="copy-mail" data-target="v-mail"><span data-l="es">Copiar</span><span data-l="en">Copy</span></button>
         </div>
+        <div class="channel">
+          <div class="k">Instagram</div>
+          <div class="v"><a href="https://www.instagram.com/codices.latam" target="_blank" rel="noopener">@codices.latam</a></div>
+        </div>
       </div>
       <p class="where">Vivi Kieffer · <span data-l="es">Asunción, Paraguay · Proyectos en toda Latinoamérica</span><span data-l="en">Asunción, Paraguay · Projects across Latin America</span></p>
     </div>
@@ -767,7 +780,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span class="wordmark" aria-hidden="true">CODICES</span>
-    <p>CODICES DECOR · CODICES ART · © 2026</p>
+    <p><a href="https://www.instagram.com/codices.latam" target="_blank" rel="noopener" style="color:inherit">INSTAGRAM @CODICES.LATAM</a> · CODICES DECOR · CODICES ART · © 2026</p>
   </div>
 </footer>
 
